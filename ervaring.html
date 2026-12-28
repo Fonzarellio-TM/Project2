@@ -9,10 +9,11 @@
     <link rel="icon" type="image/png" href="img/favicon96x96.png" sizes="96x96">
     <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
     <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="vendor/splide/css/splide.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100 pagina-ervaring">
 
     <header class="sticky-top">
         <nav class="navbar navbar-expand-lg custom-navbar py-2 py-lg-3">
@@ -44,8 +45,263 @@
         </nav>
     </header>
 
-    <main>
+    <main class="flex-grow-1 py-4 py-lg-5">
+        <div class="container-fluid px-3 px-md-4 px-lg-5">
 
+            <!-- Bovenste blok: Foto, Pitch, Talenkennis & Downloads -->
+            <section class="hero-card p-3 p-sm-4 p-lg-5 mb-4 mb-lg-5 shadow">
+                <div class="row align-items-center g-4">
+                <div class="col-12 col-md-4 col-lg-3">
+                    <div class="hero-img-wrapper shadow">
+                        <img src="img/philippewelkom.jpg" alt="Profielfoto van Philippe Fonteyn">
+                    </div>
+                </div>
+                    <div class="col-12 col-md-8 col-lg-9">
+                        <h1 class="hero-title mb-3">Curriculum Vitae &amp; Ervaring</h1>
+                        <p class="mb-3">
+                            Als veelzijdige en gedreven <strong>IT-professional</strong> combineer ik een brede technische achtergrond in systeem- en netwerkbeheer met een hands-onmentaliteit en sterke interesse in softwareontwikkeling. Zowel zelfstandig als in teamverband ben ik leergierig, analytisch en oplossingsgericht, met een duidelijke focus op coördineren, structureren en continue verbetering.
+                        </p>
+
+                        <!-- Talenkennis (min. 3 talen uit CV) -->
+                        <div class="mb-4">
+                            <h2 class="h6 fw-bold text-uppercase mb-2" style="color: var(--donkerblauwMax);">Talenkennis</h2>
+                            <div class="row g-2">
+                                <div class="col-12 col-sm-4">
+                                    <div class="p-2 rounded" style="background-color: var(--donkerblauwMax); border: 1px solid var(--oker);">
+                                        <div class="d-flex justify-content-between small fw-semibold mb-1">
+                                            <span>Nederlands</span>
+                                            <span style="color: var(--lichtblauwMin);">Moedertaal</span>
+                                        </div>
+                                        <div class="progress" style="height: 6px;">
+                                            <div class="progress-bar bg-warning" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Nederlands niveau"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-sm-4">
+                                    <div class="p-2 rounded" style="background-color: var(--donkerblauwMax); border: 1px solid var(--oker);">
+                                        <div class="d-flex justify-content-between small fw-semibold mb-1">
+                                            <span>Engels</span>
+                                            <span style="color: var(--lichtblauwMin);">Zeer goed</span>
+                                        </div>
+                                        <div class="progress" style="height: 6px;">
+                                            <div class="progress-bar bg-warning" role="progressbar" style="width: 80%;" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Engels niveau"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-sm-4">
+                                    <div class="p-2 rounded" style="background-color: var(--donkerblauwMax); border: 1px solid var(--oker);">
+                                        <div class="d-flex justify-content-between small fw-semibold mb-1">
+                                            <span>Frans</span>
+                                            <span style="color: var(--lichtblauwMin);">Goede basis</span>
+                                        </div>
+                                        <div class="progress" style="height: 6px;">
+                                            <div class="progress-bar bg-warning" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" aria-label="Frans niveau"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Downloads uit de map docs/ -->
+                        <div>
+                            <h2 class="h6 fw-bold text-uppercase mb-2" style="color: var(--donkerblauwMax);">Downloads</h2>
+                            <div class="row g-2">
+                                <div class="col-12 col-sm-4">
+                                    <a href="docs/cv.pdf" target="_blank" class="btn btn-custom-outline w-100 px-2">
+                                        Curriculum Vitae (PDF)
+                                    </a>
+                                </div>
+                                <div class="col-12 col-sm-4">
+                                    <a href="docs/itilv4_foundation_cert.pdf" target="_blank" class="btn btn-custom-outline w-100 px-2">
+                                        ITIL Certificaat (PDF)
+                                    </a>
+                                </div>
+                                <div class="col-12 col-sm-4">
+                                    <a href="docs/ccna_networkfundamentals.pdf" target="_blank" class="btn btn-custom-outline w-100 px-2">
+                                        Network Fundamentals (PDF)
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Carousel 1: Skills & Programmeertalen (Splide.js: min. 5 foto's, min. 3 zichtbaar) -->
+            <section class="portfolio-card p-3 p-sm-4 mb-4 mb-lg-5 shadow">
+                <h2 class="section-title mb-3">Development & Scripting Skills</h2>
+                <p class="small mb-4">Talen, frameworks en scriptingtools waarmee ik werk en studeer:</p>
+
+                <div id="skills-carousel" class="splide" aria-label="Carousel met programmeertalen en skills">
+                    <div class="splide__track">
+                        <ul class="splide__list">
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/skill/html.svg" alt="HTML5 logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/skill/css.svg" alt="CSS3 logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/skill/bootstrap.svg" alt="Bootstrap 5 logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/skill/sql.svg" alt="SQL logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/skill/mongodb.svg" alt="MongoDB logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/skill/csharp.svg" alt="C# logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/skill/java.svg" alt="Java logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/skill/powershell.svg" alt="PowerShell logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/skill/msdos.svg" alt="DOS CMD logo"></div></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Carousel 2: Merken & Technologieën (Splide.js: min. 5 foto's, min. 3 zichtbaar) -->
+            <section class="portfolio-card p-3 p-sm-4 mb-4 mb-lg-5 shadow">
+                <h2 class="section-title mb-3">Infrastructuur, Netwerk & Vendor-ervaring</h2>
+                <p class="small mb-4">Hardware-, netwerk- en virtualisatieplatformen waarmee ik ruime praktijkervaring heb opgebouwd:</p>
+
+                <div id="merken-carousel" class="splide" aria-label="Carousel met IT-merken en platformen">
+                    <div class="splide__track">
+                        <ul class="splide__list">
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/brand/dell.svg" alt="Dell logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/brand/hp.svg" alt="HP logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/brand/fujitsu.svg" alt="fujitsu logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/brand/cisco.svg" alt="Cisco logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/brand/fortinet.svg" alt="Fortinet logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/brand/paloalto.svg" alt="Palo Alto Networks logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/brand/ubuntu.svg" alt="Linux Ubuntu logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/brand/windows.svg" alt="MS Windows logo"></div></li>                            
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/brand/vmware.svg" alt="VMware logo"></div></li>
+                            <li class="splide__slide"><div class="skill-slide-card"><img src="img/brand/veeam.svg" alt="Veeam Backup logo"></div></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Werkervaring & Opleidingen (2 kolommen op desktop, gestapeld op mobiel/tablet) -->
+            <div class="row g-4 mb-4 mb-lg-5">
+                <!-- Kolom 1: Werkervaring -->
+                <div class="col-12 col-lg-7">
+                    <section class="portfolio-card p-3 p-sm-4 h-100 shadow">
+                        <h2 class="section-title mb-4">Werkervaring</h2>
+
+                        <div class="cv-item">
+                            <span class="cv-period">okt. 2021 – heden</span>
+                            <h3 class="h5 fw-bold mb-1">Systeem Coördinator</h3>
+                            <p class="small fw-semibold mb-2" style="color: var(--oker);">ACV-CSC Bouw, Industrie &amp; Energie – Brussel</p>
+                            <ul class="cv-list small">
+                                <li>Coördineren van IT-gerelateerde communicatie en processen tussen de confederatie en beroepsverbonden.</li>
+                                <li>Analyseren en opvolgen van technische vraagstukken en incidenten.</li>
+                                <li>Installeren, configureren en onderhouden van servers, laptops, werkstations en mobiele apparaten.</li>
+                                <li>Gebruikers- en assetbeheer, opstellen van procedures en verzorgen van opleidingen.</li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-item">
+                            <span class="cv-period">apr. 2019 – okt. 2021</span>
+                            <h3 class="h5 fw-bold mb-1">System- &amp; Network Engineer</h3>
+                            <p class="small fw-semibold mb-2" style="color: var(--oker);">CASA International nv – Olen</p>
+                            <ul class="cv-list small">
+                                <li>Technische interventies en migraties voor Casashops in België, Nederland, Luxemburg, Frankrijk en Zwitserland.</li>
+                                <li>Beheer en optimalisatie van AD, DNS, DHCP, DFS en GPO.</li>
+                                <li>Beheren, monitoren en testen van back-upsystemen en structureren van IT-assetbeheer.</li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-item">
+                            <span class="cv-period">dec. 2018 – apr. 2019</span>
+                            <h3 class="h5 fw-bold mb-1">Remote System Engineer</h3>
+                            <p class="small fw-semibold mb-2" style="color: var(--oker);">Nextel nv/sa – Wommelgem</p>
+                            <ul class="cv-list small">
+                                <li>Installeren en onderhouden van besturingssystemen, software en hardware (remote en on-site).</li>
+                                <li>Configuratie van AD, GPO, DNS, DHCP, DFS en back-upmonitoring bij zakelijke klanten.</li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-item">
+                            <span class="cv-period">sep. 2012 – dec. 2018</span>
+                            <h3 class="h5 fw-bold mb-1">ICT Support Specialist</h3>
+                            <p class="small fw-semibold mb-2" style="color: var(--oker);">AZ Herentals Sint-Elisabeth – Herentals</p>
+                            <ul class="cv-list small">
+                                <li>Eerste- en tweedelijnsondersteuning en registratie/analyse van incidenten.</li>
+                                <li>Beheren van IT-assets, werkstations, Active Directory-gebruikers en handleidingen.</li>
+                            </ul>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Kolom 2: Opleidingen, Certificaten & Kerncompetenties -->
+                <div class="col-12 col-lg-5">
+                    <section class="portfolio-card p-3 p-sm-4 h-100 shadow">
+                        <h2 class="section-title mb-4">Opleidingen &amp; Certificaten</h2>
+
+                        <div class="cv-item">
+                            <span class="cv-period">sep. 2026 – heden (Werktraject)</span>
+                            <h3 class="h5 fw-bold mb-1">Graduaat Programmeren</h3>
+                            <p class="small fw-semibold mb-1" style="color: var(--oker);">Thomas More – Campus Geel</p>
+                            <p class="small mb-0">Webontwikkeling (HTML5, CSS3, Bootstrap), C#, Java en SQL-databanken.</p>
+                        </div>
+
+                        <div class="cv-item">
+                            <span class="cv-period">sep. 2020 – jun. 2023</span>
+                            <h3 class="h5 fw-bold mb-1">Graduaat Informatica Systeem- en Netwerkbeheer</h3>
+                            <p class="small fw-semibold mb-1" style="color: var(--oker);">Thomas More – Campus Geel</p>
+                            <p class="small mb-0">Servers, besturingssystemen, virtualisatie, netwerkarchitectuur en security.</p>
+                        </div>
+
+                        <div class="cv-item">
+                            <span class="cv-period">sep. 2004 – jun. 2007</span>
+                            <h3 class="h5 fw-bold mb-1">Menswetenschappen</h3>
+                            <p class="small fw-semibold mb-0" style="color: var(--oker);">CVO Horito – Turnhout</p>
+                        </div>
+
+                        <div class="cv-item">
+                            <span class="cv-period">2021</span>
+                            <h3 class="h5 fw-bold mb-1">ITIL Foundation Certificate in IT Service Management</h3>
+                            <p class="small mb-0">Gestandaardiseerde IT-procesvoering en incidentmanagement.</p>
+                        </div>
+
+                        <div class="cv-item">
+                            <span class="cv-period">2011</span>
+                            <h3 class="h5 fw-bold mb-1">CCNA Exploration | Network Fundamentals</h3>
+                            <p class="small mb-0">Cisco routing, switching en netwerkprotocollen.</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <!-- Extra samenvatting uit CV: Infrastructuur & Eigenschappen -->
+            <section class="portfolio-card p-3 p-sm-4 shadow">
+                <div class="row g-4">
+                    <div class="col-12 col-md-6">
+                        <h2 class="section-title mb-3">Infrastructuur &amp; Security</h2>
+                        <div>
+                            <span class="skill-badge">Windows Server &amp; Windows 10/11</span>
+                            <span class="skill-badge">Active Directory &amp; GPO</span>
+                            <span class="skill-badge">Microsoft 365 &amp; Exchange Online</span>
+                            <span class="skill-badge">Microsoft Intune / Endpoint</span>
+                            <span class="skill-badge">Cisco Routing &amp; Switching</span>
+                            <span class="skill-badge">HPE Aruba Networking</span>
+                            <span class="skill-badge">Fortinet FortiGate</span>
+                            <span class="skill-badge">VMware ESXi &amp; vSphere</span>
+                            <span class="skill-badge">Veeam Backup Solutions</span>
+                            <span class="skill-badge">Citrix Virtual Apps &amp; Desktops</span>
+                            <span class="skill-badge">Synology NAS</span>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <h2 class="section-title mb-3">Persoonlijke Eigenschappen</h2>
+                        <div>
+                            <span class="skill-badge">Teamspeler</span>
+                            <span class="skill-badge">Zelfstandig</span>
+                            <span class="skill-badge">Sterk in coördinatie &amp; organisatie</span>
+                            <span class="skill-badge">Oplossingsgericht</span>
+                            <span class="skill-badge">Doorzetter</span>
+                            <span class="skill-badge">Creatief &amp; Vindingrijk</span>
+                            <span class="skill-badge">Leergierig</span>
+                            <span class="skill-badge">Kritisch</span>
+                            <span class="skill-badge">Stressbestendig</span>
+                            <span class="skill-badge">Flexibel</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
     </main>
 
     <footer class="custom-footer py-4 mt-auto">
@@ -80,6 +336,27 @@
     </footer>
 
     <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="vendor/splide/js/splide.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const splideOpties = {
+                type: 'loop',
+                perPage: 5,
+                perMove: 1,
+                gap: '1rem',
+                autoplay: true,
+                interval: 2600,
+                breakpoints: {
+                    992: { perPage: 4 },
+                    768: { perPage: 3 },
+                    576: { perPage: 3 }
+                }
+            };
+
+            new Splide('#skills-carousel', splideOpties).mount();
+            new Splide('#merken-carousel', splideOpties).mount();
+        });
+    </script>  
 
 </body>
 </html>

@@ -361,6 +361,81 @@ body {
 }
 
 
+/* ----------------------- PAGINA: ERVARING & CV (ERVARING.HTML) -----------------------*/
+.cv-item {
+    border-left: 3px solid var(--oker);
+    padding-left: 1.1rem;
+    margin-bottom: 1.75rem;
+}
+
+.cv-item:last-child {
+    margin-bottom: 0;
+}
+
+.cv-period {
+    color: var(--lichtblauwMin);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.cv-list {
+    padding-left: 1.15rem;
+    margin-bottom: 0;
+}
+
+.cv-list li {
+    margin-bottom: 0.3rem;
+}
+
+.skill-badge {
+    background-color: var(--donkerblauwMin);
+    border: 1px solid var(--lichtblauwMax);
+    color: var(--wittekst);
+    font-weight: 500;
+    padding: 0.4rem 0.7rem;
+    border-radius: var(--radius);
+    display: inline-block;
+    margin: 0.2rem;
+    font-size: 0.85rem;
+}
+
+.skill-slide-card {
+    background-color: var(--donkerblauwMin);
+    border: 2px solid var(--oker);
+    border-radius: var(--radius);
+    padding: 1.25rem 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 110px;
+    transition: transform var(--transitie), background-color var(--transitie);
+}
+
+.skill-slide-card img {
+    height: 55px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    margin-bottom: 0.5rem;
+}
+
+@media (min-width: 768px) {
+    .skill-slide-card img {
+        height: 70px;
+    }
+}
+
+.pagina-ervaring .portfolio-card:hover {
+    transform: none;
+    border-color: var(--mediumblauw);
+}
+
+.pagina-ervaring .skill-slide-card:hover {
+    transform: none;
+    border-color: var(--oker);
+}
+
+
 /* ----------------------- FOOTER (ALLE PAGINA'S) -----------------------*/
 .custom-footer {
     background: linear-gradient(to top, var(--donkerblauwMax), var(--donkerblauwMin));
