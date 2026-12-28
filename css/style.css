@@ -136,25 +136,21 @@ body {
     }
 }
 
+.portfolio-card > a {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border-bottom: 2px solid var(--oker);
+}
+
 .portfolio-card .card-img-top {
     width: 100%;
-    height: 190px;
+    height: 100%;
     object-fit: cover;
-    object-position: center;
-    border-bottom: 2px solid var(--oker);
+    object-position: left center;
+    display: block;
     transition: opacity var(--transitie);
-}
-
-@media (min-width: 768px) {
-    .portfolio-card .card-img-top {
-        height: 210px;
-    }
-}
-
-@media (min-width: 992px) {
-    .portfolio-card .card-img-top {
-        height: 260px;
-    }
 }
 
 .portfolio-card a:hover .card-img-top {
@@ -226,14 +222,12 @@ body {
     background-color: var(--lichtblauwMin);
     width: 100%;
     max-width: 280px;
-    aspect-ratio: 1 / 1;
     margin: 0 auto;
 }
 
 .hero-img-wrapper img {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
     object-position: 36% 35%;
     transform: scale(1.12);
     display: block;
@@ -254,17 +248,13 @@ body {
 
 @media (min-width: 768px) {
     .hero-img-wrapper {
-        width: 340px;
-        max-width: 340px;
-        aspect-ratio: 1 / 1;
+        max-width: 360px;
     }
 }
 
 @media (min-width: 992px) {
     .hero-img-wrapper {
-        width: 100%;
-        max-width: 420px;
-        aspect-ratio: 1 / 1;
+        max-width: 440px;
         border-width: 4px;
     }
 }
@@ -285,15 +275,29 @@ body {
     object-position: center;
 }
 
+.hobby-carousel .carousel-indicators {
+    bottom: auto;
+    top: 265px;
+    margin-bottom: 0;
+}
+
 @media (min-width: 768px) {
     .hobby-carousel .carousel-item img {
         height: 450px;
+    }
+
+    .hobby-carousel .carousel-indicators {
+        top: 415px;
     }
 }
 
 @media (min-width: 992px) {
     .hobby-carousel .carousel-item img {
         height: 580px;
+    }
+
+    .hobby-carousel .carousel-indicators {
+        top: 545px;
     }
 }
 
@@ -323,6 +327,35 @@ body {
 
 .portfolio-card ul .custom-link:hover {
     color: var(--oker);
+}
+
+
+/* ----------------------- PAGINA: CONTACT (CONTACT.HTML) - FORMULIER -----------------------*/
+.form-control-custom,
+.form-select-custom {
+    background-color: var(--donkerblauwMin);
+    border: 1px solid var(--mediumblauw);
+    color: var(--wittekst);
+    border-radius: var(--radius);
+    padding: 0.65rem 0.85rem;
+    transition: border-color var(--transitie), box-shadow var(--transitie);
+}
+
+.form-control-custom::placeholder {
+    color: rgba(230, 227, 227, 0.55);
+}
+
+.form-control-custom:focus,
+.form-select-custom:focus {
+    background-color: var(--donkerblauwMin);
+    color: var(--wittekst);
+    border-color: var(--oker);
+    box-shadow: 0 0 0 0.2rem rgba(181, 137, 0, 0.25);
+}
+
+.form-select-custom option {
+    background-color: var(--donkerblauwMax);
+    color: var(--wittekst);
 }
 
 

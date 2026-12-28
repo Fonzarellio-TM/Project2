@@ -44,8 +44,117 @@
         </nav>
     </header>
 
-    <main>
+    <main class="flex-grow-1 py-4 py-lg-5">
+        <div class="container-fluid px-3 px-md-4 px-lg-5">
 
+            <!-- Introductieblok (tekst uit je vorige site) -->
+            <section class="hero-card p-3 p-sm-4 p-lg-5 mb-4 mb-lg-5 shadow">
+                <h1 class="hero-title mb-3">Contacteer mij</h1>
+                <p class="fw-medium mb-3">
+                    Ik sta altijd open voor een goed gesprek over interessante IT-uitdagingen, softwareontwikkeling, systeem- en netwerkbeheer of data-analyse. Met een brede interesse in zowel de onderliggende infrastructuur als slimme code en datagedreven inzichten, denk ik graag mee over hoe technologie processen echt vooruit kan helpen.
+                </p>
+                <p class="mb-0">
+                    Heb je een concreet project in gedachten, loop je tegen een technisch vraagstuk aan of zoek je iemand met een analytische blik om mee te sparren? Ook als je gewoon vrijblijvend wilt kennismaken of van gedachten wilt wisselen over het vakgebied, hoor ik graag van je.
+                </p>
+            </section>
+
+            <!-- 2 Kolommen (Mobile-First: gestapeld op mobiel -> naast elkaar op desktop) -->
+            <div class="row g-4">
+
+                <!-- Kolom 1: Gegevens & LinkedIn -->
+                <div class="col-12 col-lg-5">
+                    <section class="portfolio-card p-3 p-sm-4 h-100 shadow d-flex flex-column">
+                        <h2 class="section-title mb-4">Via LinkedIn, GitHub of Discord</h2>
+
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2">
+                                <strong style="color: var(--lichtblauwMin);">Naam &amp; voornaam:</strong> Philippe Fonteyn
+                            </li>
+                            <li class="mb-2">
+                                <strong style="color: var(--lichtblauwMin);">Studierichting:</strong> Graduaat Programmeren (Werktraject) – Thomas More
+                            </li>
+                            <li class="mb-2">
+                                <strong style="color: var(--lichtblauwMin);">Woonplaats &amp; land:</strong> Herentals, België
+                            </li>
+                            <li class="mb-2">
+                                <strong style="color: var(--lichtblauwMin);">Discord:</strong> philippetm_73225
+                            </li>
+                        </ul>
+
+                        <div class="mb-3">
+                            <img src="img/linkedin_philippe.png" alt="Voorbeeld van het LinkedIn-profiel van Philippe Fonteyn" class="img-fluid rounded border border-warning">
+                        </div>
+
+                        <p class="small mb-4">
+                            Je kan mij altijd een bericht of connectieverzoek sturen via LinkedIn, GitHub of Discord.
+                        </p>
+
+                        <div class="d-grid gap-2 mt-auto">
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-custom-outline">
+                                Naar mijn LinkedIn-profiel
+                            </a>
+                            <a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="btn btn-custom-outline">
+                                Contacteer mij via Discord
+                            </a>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Kolom 2: Contactformulier naar tm-statweb.be/sendmail.php -->
+                <div class="col-12 col-lg-7">
+                    <section class="portfolio-card p-3 p-sm-4 h-100 shadow">
+                        <h2 class="section-title mb-4">Via het contactformulier</h2>
+
+                        <form action="https://tm-statweb.be/sendmail.php" method="post" target="_blank">
+                            <input type="hidden" name="studentemail" value="r0849269@student.thomasmore.be">
+
+                            <!-- Naam en voornaam -->
+                            <div class="mb-3">
+                                <label for="naam" class="form-label fw-semibold">Jouw naam<span style="color: var(--oker);">*</span></label>
+                                <input type="text" class="form-control form-control-custom" id="naam" name="naam" placeholder="Jouw voor- en achternaam" required>
+                            </div>
+
+                            <!-- E-mailadres -->
+                            <div class="mb-3">
+                                <label for="email" class="form-label fw-semibold">E-mailadres <span style="color: var(--oker);">*</span></label>
+                                <input type="email" class="form-control form-control-custom" id="email" name="email" placeholder="naam@voorbeeld.be" required>
+                            </div>
+
+                            <!-- Interesse in skills (selectielijst) -->
+                            <div class="mb-3">
+                                <label for="subject" class="form-label fw-semibold">Interesse in skills / Onderwerp <span style="color: var(--oker);">*</span></label>
+                                <select class="form-select form-select-custom" id="subject" name="subject" required>
+                                    <option value="" selected disabled>-- Kies een skill of onderwerp --</option>
+                                    <option value="Systeem- en Netwerkbeheer">Systeem- en Netwerkbeheer</option>
+                                    <option value="Webontwikkeling (HTML5, CSS3, Bootstrap)">Webontwikkeling (HTML5, CSS3, Bootstrap)</option>
+                                    <option value="Softwareontwikkeling (C# / .NET)">Softwareontwikkeling (C# / .NET)</option>
+                                    <option value="Databanken & SQL">Databanken &amp; SQL</option>
+                                    <option value="ITIL & Procesoptimalisatie">ITIL &amp; Procesoptimalisatie</option>
+                                    <option value="Kennismaking / Samenwerking">Kennismaking / Samenwerking</option>
+                                </select>
+                            </div>
+
+                            <!-- Vraag / Bericht -->
+                            <div class="mb-4">
+                                <label for="bericht" class="form-label fw-semibold">Vraag of bericht <span style="color: var(--oker);">*</span></label>
+                                <textarea class="form-control form-control-custom" id="bericht" name="bericht" rows="6" placeholder="Typ hier jouw vraag of bericht..." required></textarea>
+                            </div>
+
+                            <!-- Knoppen -->
+                            <div class="d-grid d-sm-flex gap-2 gap-sm-3 justify-content-sm-end">
+                                <button type="reset" class="btn btn-custom-outline px-4">
+                                    Velden wissen
+                                </button>
+                                <button type="submit" class="btn btn-custom-primary px-4">
+                                    Bericht versturen
+                                </button>
+                            </div>
+                        </form>
+                    </section>
+                </div>
+
+            </div>
+        </div>
     </main>
 
     <footer class="custom-footer py-4 mt-auto">
