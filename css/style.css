@@ -270,6 +270,62 @@ body {
 }
 
 
+/* ----------------------- PAGINA: HOBBY'S (HOBBY.HTML) - BOOTSTRAP CAROUSEL -----------------------*/
+.hobby-carousel {
+    border: 2px solid var(--oker);
+    border-radius: var(--radius);
+    overflow: hidden;
+    background-color: var(--donkerblauwMax);
+}
+
+.hobby-carousel .carousel-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+}
+
+@media (min-width: 768px) {
+    .hobby-carousel .carousel-item img {
+        height: 450px;
+    }
+}
+
+@media (min-width: 992px) {
+    .hobby-carousel .carousel-item img {
+        height: 580px;
+    }
+}
+
+.hobby-caption-box {
+    background-color: rgba(8, 30, 53, 0.92);
+    border-top: 2px solid var(--oker);
+    padding: 1.15rem 1.35rem;
+    color: var(--wittekst);
+}
+
+.hobby-caption-box h3 {
+    color: var(--lichtblauwMin);
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.35rem;
+}
+
+.hobby-caption-box p {
+    font-size: 1.05rem;
+    line-height: 1.55;
+}
+
+.portfolio-card ul .custom-link {
+    color: var(--wittekst);
+    font-weight: 400;
+}
+
+.portfolio-card ul .custom-link:hover {
+    color: var(--oker);
+}
+
+
 /* ----------------------- FOOTER (ALLE PAGINA'S) -----------------------*/
 .custom-footer {
     background: linear-gradient(to top, var(--donkerblauwMax), var(--donkerblauwMin));

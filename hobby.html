@@ -44,8 +44,210 @@
         </nav>
     </header>
 
-    <main>
+    <main class="flex-grow-1 py-4 py-lg-5">
+        <div class="container-fluid px-3 px-md-4 px-lg-5">
+            <!-- Titel en Inleiding -->
+            <section class="hero-card p-3 p-sm-4 p-lg-5 mb-4 mb-lg-5 shadow">
+                <h1 class="hero-title mb-3">Hobby's &amp; Interesses</h1>
+                <p class="fw-medium mb-2">
+                    Een uitdagende job als ICT Systeemcoördinator combineren met een werktraject Programmeren vraagt heel wat focus en denkwerk. Juist daarom vind ik het belangrijk om in mijn vrije tijd bewust tijd te maken voor ontspanning, beweging en verdieping.
+                </p>    
+                <p class="mb-0">
+                    Of ik nu de natuur intrek voor <strong>een stevige wandeling</strong>, mij verlies in <strong>een goed boek</strong>, <strong>een plaat opleg</strong> voor dat authentieke geluid, samen <strong>met mijn zoon game</strong> of <strong>supporter voor RSC Anderlecht</strong>, hieronder ontdek je wat mij buiten de IT-wereld drijft en energie geeft.
+                </p>
+            </section>
 
+            <!-- Standaard Bootstrap 5.3 Carousel met 6 foto's (1 per keer + korte tekst per slide) -->
+            <section class="mb-4 mb-lg-5">
+                <h2 class="section-title mb-3">Sfeerbeelden uit mijn vrije tijd</h2>
+
+                <div id="hobbyCarousel" class="carousel slide hobby-carousel shadow" data-bs-ride="carousel">
+                    <!-- Indicators (6 slides) -->
+                    <div class="carousel-indicators" style="bottom: 85px;">
+                        <button type="button" data-bs-target="#hobbyCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#hobbyCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#hobbyCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#hobbyCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                        <button type="button" data-bs-target="#hobbyCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                        <button type="button" data-bs-target="#hobbyCarousel" data-bs-slide-to="5" aria-label="Slide 6"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <!-- Slide 1: Wandelen -->
+                        <div class="carousel-item active">
+                            <img src="img/wandelen.jpg" class="d-block w-100" alt="Wandelen in de Kempense natuur">
+                            <div class="hobby-caption-box">
+                                <h3>Wandelen in de natuur</h3>
+                                <p class="mb-0">Tijdens een stevige bos- of heidewandeling komen de beste ideeën vaak vanzelf.</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2: Lezen -->
+                        <div class="carousel-item">
+                            <img src="img/lezen.jpg" class="d-block w-100" alt="Papieren boeken lezen">
+                            <div class="hobby-caption-box">
+                                <h3>Je verdiepen in een papieren boek</h3>
+                                <p class="mb-0">Na een dag achter beeldschermen gaat er niets boven het gevoel van echt papier.</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3: Vinyl / Platen -->
+                        <div class="carousel-item">
+                            <img src="img/platen.jpg" class="d-block w-100" alt="Luisteren naar vinylplaten">
+                            <div class="hobby-caption-box">
+                                <h3>Het warme geluid van vinyl</h3>
+                                <p class="mb-0">Een plaat opleggen zorgt voor een ongecomprimeerd en authentiek geluid vol warme nuances.</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 4: Films & Documentaires -->
+                        <div class="carousel-item">
+                            <img src="img/film_docu.jpg" class="d-block w-100" alt="Films en documentaires">
+                            <div class="hobby-caption-box">
+                                <h3>Films &amp; boeiende documentaires</h3>
+                                <p class="mb-0">Van meeslepende cinema tot diepgravende documentaires over geschiedenis, wetenschap en technologie.</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 5: RSC Anderlecht -->
+                        <div class="carousel-item">
+                            <img src="img/lottopark.jpg" class="d-block w-100" alt="Het Lotto Park van RSC Anderlecht">
+                            <div class="hobby-caption-box">
+                                <h3>RSC Anderlecht</h3>
+                                <p class="mb-0">Paars-wit bloed wordt van generatie op generatie doorgegeven. Supporter in goede én kwade dagen.</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 6: Gaming -->
+                        <div class="carousel-item">
+                            <img src="img/gaming.jpg" class="d-block w-100" alt="Gaming op console of pc">
+                            <div class="hobby-caption-box">
+                                <h3>Co-op gaming met mijn zoon</h3>
+                                <p class="mb-0">Op gaming staat geen leeftijd! Zeker niet wanneer je die passie samen met je zoon kunt delen.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vorige / Volgende knoppen -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#hobbyCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Vorige</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#hobbyCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Volgende</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Extra gestructureerde uitleg over alle 6 hobby's -->
+            <section>
+                <h2 class="section-title mb-4">Waar ik mijn energie uit haal</h2>
+
+                <section class="row g-3 g-lg-4">
+                    <!-- Hobby 1: Wandelen & buitenlucht -->
+                    <div class="col-12 col-md-6">
+                        <article class="portfolio-card p-3 p-sm-4 h-100 shadow d-flex flex-column">
+                            <h3 class="card-title h5 mb-3">Wandelen &amp; buitenlucht</h3>
+                            <p>
+                                Mijn 25 jaar betrokkenheid binnen scouting hebben ervoor gezorgd dat ik nog steeds een grote liefde koester voor het buitenleven en wandelen. Voor mij is er niets zo ontspannend als na een drukke werkdag of een intensieve avondsessie programmeren de wandelschoenen aan te trekken en een lange, verkwikkende tocht door de natuur te maken.
+                            </p>
+                            <p>
+                                Tijdens het wandelen maak ik mijn hoofd helemaal leeg. Het helpt mij om afstand te nemen van complexe technische vraagstukken en vaak ontstaan de beste ideeën net wanneer je even niet naar een scherm kijkt. Zowel dicht bij huis in de Kempen als tijdens dagtochten elders in Vlaanderen geniet ik van rustige bos- en heidepaden.
+                            </p>
+                            <ul class="list-unstyled small mt-auto pt-2 mb-0">
+                                <li class="mb-1"><strong style="color: var(--lichtblauwMin);">Favoriete regio's:</strong> De Kempense bossen, de Kalmthoutse Heide en Nationaal Park Hoge Kempen</li>
+                                <li><strong style="color: var(--lichtblauwMin);">Handige inspiratiebron:</strong> <a href="https://wandeleninlimburg.be" target="_blank" rel="noopener noreferrer" class="custom-link">www.wandeleninlimburg.be</a></li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <!-- Hobby 2: Lezen -->
+                    <div class="col-12 col-md-6">
+                        <article class="portfolio-card p-3 p-sm-4 h-100 shadow d-flex flex-column">
+                            <h3 class="card-title h5 mb-3">Lezen</h3>
+                            <p>
+                                Naast wandelen houd ik ontzettend veel van lezen. Waar ik beroepshalve de hele dag digitaal werk, verkies ik in mijn vrije tijd resoluut het echte papieren boek boven een e-reader. Het vasthouden van een boek, het omslaan van de bladzijden en even volledig offline zijn geven mij een rust die een scherm niet kan evenaren.
+                            </p>
+                            <p>
+                                Fictie en klassieke romans zijn minder aan mij besteed. Ik verdiep mij het liefst in waargebeurde verhalen, geschiedenis en boeken die inzicht geven in hoe onze maatschappij en economie gevormd zijn. Een sterke biografie of een goed onderbouwd historisch werk kan mij urenlang boeien.
+                            </p>
+                            <ul class="list-unstyled small mt-auto pt-2 mb-0">
+                                <li class="mb-1"><strong style="color: var(--lichtblauwMin);">Voorkeursgenres:</strong> Historische werken, socio-economische analyses en biografieën</li>
+                                <li><strong style="color: var(--lichtblauwMin);">Aanrader voor tweedehands boeken:</strong> <a href="https://deslegte.com" target="_blank" rel="noopener noreferrer" class="custom-link">https://deslegte.com</a></li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <!-- Hobby 3: Film & documentaires -->
+                    <div class="col-12 col-md-6">
+                        <article class="portfolio-card p-3 p-sm-4 h-100 shadow d-flex flex-column">
+                            <h3 class="card-title h5 mb-3">Film &amp; documentaires</h3>
+                            <p>
+                                Wanneer ik 's avonds wil ontspannen in de zetel, kijk ik graag naar een sterke film of een meeslepende documentaire. Een avondje ontspanning hoeft voor mij niet altijd in een drukke cinemazaal plaats te vinden; thuis in alle rust een goed verhaal volgen is minstens even aangenaam.
+                            </p>
+                            <p>
+                                Qua films gaat mijn voorkeur uit naar spannende thrillers en realistische drama's met een sterk scenario. Daarnaast ben ik een groot liefhebber van documentaires over geschiedenis, technologie, wetenschap of opmerkelijke levensverhalen, omdat die ontspanning combineren met nieuwe inzichten.
+                            </p>
+                            <ul class="list-unstyled small mt-auto pt-2 mb-0">
+                                <li class="mb-1"><strong style="color: var(--lichtblauwMin);">Beleving:</strong> Samen met mijn zoon gamen en meeslepende games ontdekken</li>
+                                <li><strong style="color: var(--lichtblauwMin);">Meer ontdekken:</strong> <a href="https://playstation.com" target="_blank" rel="noopener noreferrer" class="custom-link">https://playstation.com</a></li>
+                            </ul>
+                        </article>
+                    </div>
+                                        <!-- Hobby 4: Vinyllover & muziek -->
+                    <div class="col-12 col-md-6">
+                        <article class="portfolio-card p-3 p-sm-4 h-100 shadow d-flex flex-column">
+                            <h3 class="card-title h5 mb-3">Vinyllover &amp; muziek</h3>
+                            <p>
+                                Muziek speelt een belangrijke rol in mijn ontspanning, en dan bij voorkeur op vinyl. Op zoek gaan naar die ene speciale lp die nog in de collectie ontbreekt — in platenwinkels, op beurzen of online — is een hobby op zich waar ik veel plezier uit haal.
+                            </p>
+                            <p>
+                                Een plaat zorgvuldig uit de hoes halen, op de platenspeler leggen en luisteren naar dat warme, authentieke geluid met een subtiel gekraak op de achtergrond dwingt je om echt aandacht te hebben voor de muziek. In plaats van vluchtig nummers over te slaan via streaming, luister ik zo weer bewust naar een volledig album van begin tot eind.
+                            </p>
+                            <ul class="list-unstyled small mt-auto pt-2 mb-0">
+                                <li class="mb-1"><strong style="color: var(--lichtblauwMin);">Beleving:</strong> Volledige albums beluisteren en gerichte lp-uitgaven verzamelen</li>
+                                <li><strong style="color: var(--lichtblauwMin);">Hét online platform voor verzamelaars:</strong> <a href="https://discogs.com" target="_blank" rel="noopener noreferrer" class="custom-link">https://discogs.com</a></li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <!-- Hobby 5: RSC Anderlecht -->
+                    <div class="col-12 col-md-6">
+                        <article class="portfolio-card p-3 p-sm-4 h-100 shadow d-flex flex-column">
+                            <h3 class="card-title h5 mb-3">RSC Anderlecht</h3>
+                            <p>
+                                De liefde voor voetbal en in het bijzonder voor RSC Anderlecht zit diep geworteld: het paars-witte bloed werd via de familie van generatie op generatie doorgegeven. Een wedstrijd volgen is voor mij een vast moment van beleving en verbondenheid.
+                            </p>
+                            <p>
+                                Een echte supporter ben je niet alleen wanneer de prijzen binnenstromen en alles vanzelf gaat, maar net zo goed tijdens de moeilijkere seizoenen. In goede én kwade dagen blijf ik achter Sporting staan en kijk ik telkens weer uit naar de volgende match.
+                            </p>
+                            <ul class="list-unstyled small mt-auto pt-2 mb-0">
+                                <li class="mb-1"><strong style="color: var(--lichtblauwMin);">Clubliefde:</strong> Paars-wit supporter in goede en kwade dagen</li>
+                                <li><strong style="color: var(--lichtblauwMin);">Officiële clubwebsite:</strong> <a href="https://rsca.be" target="_blank" rel="noopener noreferrer" class="custom-link">www.rsca.be</a></li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <!-- Hobby 6: Gaming -->
+                    <div class="col-12 col-md-6">
+                        <article class="portfolio-card p-3 p-sm-4 h-100 shadow d-flex flex-column">
+                            <h3 class="card-title h5 mb-3">Gaming</h3>
+                            <p>
+                                Ondanks de jaren op de teller kan ik nog altijd oprecht genieten van een sterke game om even te ontspannen. Even opgaan in een goed uitgewerkt verhaal of een tactische uitdaging is een fijne manier om de batterijen op te laden.
+                            </p>
+                            <p>
+                                Wat het extra bijzonder maakt, is dat mijn zoon duidelijk mijn gamegenen heeft meegekregen. Samen achter de console kruipen, overleggen en elkaar uitdagen zorgt steevast voor gezellige en memorabele momenten samen.
+                            </p>
+                            <ul class="list-unstyled small mt-auto pt-2 mb-0">
+                                <li class="mb-1"><strong style="color: var(--lichtblauwMin);">Beleving:</strong> Samen met mijn zoon gamen en meeslepende games ontdekken</li>
+                                <li><strong style="color: var(--lichtblauwMin);">Meer ontdekken:</strong> <a href="https://playstation.com" target="_blank" rel="noopener noreferrer" class="custom-link">www.playstation.com</a></li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </div>
     </main>
 
     <footer class="custom-footer py-4 mt-auto">
