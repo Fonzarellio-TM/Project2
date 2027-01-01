@@ -79,8 +79,8 @@ body {
     color: var(--oker);
 }
 
-.custom-navbar .nav-link.active {
-    color: var(--oker) !important;
+.custom-navbar .navbar-nav .nav-link.active {
+    color: var(--oker);
     border-bottom: 2px solid var(--oker);
 }
 
@@ -522,6 +522,3 @@ body {
 .social-icon-link:hover {
     color: var(--oker);
 }
-
-
-/* Online Launch Final*/
