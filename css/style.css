@@ -12,6 +12,10 @@
     --transitie: 0.25s ease;
 }
 
+html, body {
+    overflow-x: hidden;
+}
+
 body {
     font-family: var(--font-primair);
     font-size: 0.95rem;
@@ -32,7 +36,9 @@ body {
         font-size: 1rem;
         background-attachment: fixed;
     }
+}
 
+@media (min-width: 1200px) {
     main > .container-fluid {
         width: 70%;
         margin-left: auto;
@@ -131,7 +137,7 @@ body {
 }
 
 @media (min-width: 992px) {
-    .portfolio-card:hover {
+    .pagina-start .portfolio-card:hover {
         transform: translateY(-4px);
         border-color: var(--oker);
     }
@@ -332,7 +338,7 @@ body {
 }
 
 
-/* ----------------------- PAGINA: CONTACT (CONTACT.HTML) - FORMULIER -----------------------*/
+/* ----------------------- PAGINA: CONTACT (CONTACT.HTML) - KANALEN & FORMULIER -----------------------*/
 .form-control-custom,
 .form-select-custom {
     background-color: var(--donkerblauwMin);
@@ -358,6 +364,59 @@ body {
 .form-select-custom option {
     background-color: var(--donkerblauwMax);
     color: var(--wittekst);
+}
+
+.contact-profile-box {
+    background-color: var(--mediumblauw);
+    border: 1px solid var(--lichtblauwMax);
+    border-radius: var(--radius);
+    padding: 1.15rem 1.25rem;
+}
+
+.contact-profile-box .contact-icon-circle {
+    background-color: var(--donkerblauwMax);
+    border-color: var(--oker);
+}
+
+.contact-info-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.contact-info-list li {
+    padding: 1.15rem 0;
+    border-bottom: 1px solid rgba(23, 93, 167, 0.55);
+}
+
+.contact-info-list li:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.contact-info-list .custom-link {
+    font-size: 1.08rem;
+}
+
+.contact-icon-circle {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background-color: var(--donkerblauwMin);
+    border: 2px solid var(--lichtblauwMin);
+    color: var(--lichtblauwMin);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: var(--transitie);
+}
+
+.contact-info-list a:hover .contact-icon-circle {
+    background-color: var(--oker);
+    border-color: var(--oker);
+    color: var(--donkerblauwMax);
 }
 
 
@@ -403,36 +462,44 @@ body {
     background-color: var(--donkerblauwMin);
     border: 2px solid var(--oker);
     border-radius: var(--radius);
-    padding: 1.25rem 0.75rem;
+    padding: 1rem 0.75rem 0.75rem;
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    height: 110px;
+    justify-content: flex-start;
+    height: 125px;
+    text-align: center;
     transition: transform var(--transitie), background-color var(--transitie);
 }
 
 .skill-slide-card img {
+    width: 75px;
     height: 55px;
-    width: auto;
-    max-width: 100%;
     object-fit: contain;
-    margin-bottom: 0.5rem;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.skill-slide-card span {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--wittekst);
+    line-height: 1.2;
+    margin-top: 0.5rem;
+    min-height: 2.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 @media (min-width: 768px) {
-    .skill-slide-card img {
-        height: 70px;
+    .skill-slide-card {
+        height: 140px;
     }
-}
 
-.pagina-ervaring .portfolio-card:hover {
-    transform: none;
-    border-color: var(--mediumblauw);
-}
-
-.pagina-ervaring .skill-slide-card:hover {
-    transform: none;
-    border-color: var(--oker);
+    .skill-slide-card img {
+        height: 62px;
+    }
 }
 
 
